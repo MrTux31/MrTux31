@@ -1,4 +1,4 @@
-# 💫 A propos de moi :
+# A propos de moi :
 Étudiant en informatique à l'IUT de Blagnac, je m’oriente principalement vers le développement backend. <br>
 
 Je m’intéresse particulièrement à la conception d’architectures propres, à la gestion de bases de données et à la qualité du code.  <br>
